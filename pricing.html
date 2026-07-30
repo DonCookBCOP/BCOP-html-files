@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+  <title>Pricing — Bundle, System 1, System 2 | Builder Co-Op Network</title>
+  <meta name="description" content="Real 2026 pricing. Bundle (both systems) from $1,297/mo; Co-Op Network standalone from $497/mo; AI OSC (Ava) standalone from $997/mo. Replaces the $4–12K/mo fragmented stack most builders run today. Founding-member discount and 36-month rate lock available." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pricing — Builder Co-Op Network" />
+  <meta property="og:description" content="Three tiers per system, plus a Bundle. Replaces the fragmented stack most builders spend $4–12K/mo on." />
+  <meta property="og:url" content="https://BuilderCoOpNetwork.com/pricing.html" />
+  <meta property="og:image" content="https://BuilderCoOpNetwork.com/assets/og-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="assets/styles.css" />
+
+  <!-- JSON-LD: SoftwareApplication with real Bundle prices -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Builder Co-Op Network",
+    "alternateName": "V2 Builder Co-Op Network",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "NAR-compliant Co-Op Agent Network and 24/7 AI Onsite Sales Coordinator (Ava) built for new-construction home builders. Replaces the fragmented CRM + dialer + scheduling + commission-tracker stack most builders run today.",
+    "offers": [
+      {"@type":"Offer","name":"Bundle — Starter","description":"Both systems: Co-Op Agent Network + Ava (AI OSC). For 1–2 subdivisions, under 50 closings/year.","priceCurrency":"USD","price":"1297","priceSpecification":{"@type":"UnitPriceSpecification","price":"1297","priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","value":"1","unitCode":"MON"}},"availability":"https://schema.org/InStock","url":"https://BuilderCoOpNetwork.com/pricing.html#bundle"},
+      {"@type":"Offer","name":"Bundle — Mid-Range","description":"Both systems for 3–10 subdivisions, 50–200 closings/year.","priceCurrency":"USD","price":"2497","priceSpecification":{"@type":"UnitPriceSpecification","price":"2497","priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","value":"1","unitCode":"MON"}},"availability":"https://schema.org/InStock","url":"https://BuilderCoOpNetwork.com/pricing.html#bundle"},
+      {"@type":"Offer","name":"Bundle — Enterprise","description":"Both systems for 10+ subdivisions, 200+ closings/year.","priceCurrency":"USD","price":"4997","priceSpecification":{"@type":"UnitPriceSpecification","price":"4997","priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","value":"1","unitCode":"MON"}},"availability":"https://schema.org/InStock","url":"https://BuilderCoOpNetwork.com/pricing.html#bundle"}
+    ],
+    "provider": {"@type":"Organization","name":"Builder Co-Op Network","url":"https://BuilderCoOpNetwork.com"}
+  }
+  </script>
+
+  <style>
+    .price-card { display:flex; flex-direction:column; height: 100%; }
+    .price-card .tag { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--amber-600); font-weight: 700; margin-bottom: 6px; }
+    .price-card h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .price-card .best-for { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
+    .price-card .price-block { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 14px 0; margin-bottom: 14px; }
+    .price-card .price-line { display: flex; justify-content: space-between; align-items: baseline; margin: 2px 0; }
+    .price-card .price-label { font-size: 0.85rem; color: var(--muted); }
+    .price-card .price-value { font-size: 1.35rem; font-weight: 800; color: var(--navy); line-height: 1.1; }
+    .price-card .price-value small { font-size: 0.72rem; font-weight: 500; color: var(--muted); }
+    .price-card ul { list-style:none; padding:0; margin: 0 0 20px; font-size: 0.94rem; }
+    .price-card ul li { padding: 6px 0; border-bottom:1px dashed var(--border); }
+    .price-card ul li:last-child { border-bottom: none; }
+    .price-card ul li::before { content: "✓ "; color: var(--success); font-weight: 800; }
+    .price-card .btn { margin-top: auto; }
+    .price-card .savings-band {
+      background: linear-gradient(90deg, #FEF3C7 0%, #FDE68A 100%);
+      color: #7C2D12; font-weight: 700; font-size: 0.85rem;
+      padding: 8px 12px; border-radius: 6px; text-align: center;
+      margin-bottom: 14px;
+    }
+    .price-card.featured { border-color: var(--amber); position: relative; box-shadow: var(--shadow-md); }
+    .price-card.featured::before {
+      content: "MOST POPULAR"; position:absolute; top:-12px; left:50%; transform: translateX(-50%);
+      background: var(--amber); color: var(--navy-900); padding: 4px 10px; border-radius: 999px;
+      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.12em;
+    }
+    .system-hero { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; margin-bottom: 24px; }
+    .system-hero .sys-mark { width: 56px; height: 56px; border-radius: 12px; background: var(--navy); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.95rem; }
+    .system-hero .sys-mark.amber { background: var(--amber); color: var(--navy-900); }
+    .system-hero .sys-mark.bundle { background: linear-gradient(135deg, var(--navy), var(--amber)); color: #fff; }
+    .system-hero h2 { margin: 0; font-size: 1.7rem; }
+    .system-hero .sys-desc { color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
+
+    .price-jump { display:flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 20px 0 0; }
+    .price-jump a { padding: 8px 16px; background:#fff; border:1px solid var(--border); border-radius: 999px; font-weight: 600; color: var(--navy); font-size: 0.9rem; }
+    .price-jump a:hover { background: var(--navy); color: #fff; text-decoration: none; }
+
+    .addon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 900px) { .addon-grid { grid-template-columns: 1fr; } }
+    .addon { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 18px; }
+    .addon h4 { color: var(--navy); margin: 0 0 6px; font-size: 1rem; }
+    .addon .addon-price { color: var(--amber-600); font-weight: 700; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="Builder Co-Op Network — home">
+        <span class="brand-mark">BC</span>
+        <span>Builder Co-Op Network<small>NAR-Compliant Sales Platform for Home Builders</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="builders.html">For Builders</a>
+        <a href="for-agents.html">For Agents</a>
+        <a href="for-partners.html">Lenders &amp; Title</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="founding-member.html" class="btn btn-primary btn-sm">Become a Founding Member</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="container container--narrow text-center">
+        <span class="counter-pill" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          Founding member pricing — <strong><span data-counter-remaining>21</span> of <span data-counter-total>25</span></strong> spots remaining
+        </span>
+        <span class="eyebrow mt-3">Pricing</span>
+        <h1 id="hero-h">You're already spending $4–12K a month on a fragmented stack. We replace it and add AI for less.</h1>
+        <p class="lead">
+          Most small and mid-size home builders (5–500 closings/year) run a patchwork today &mdash; CRM, dialer,
+          scheduling tool, inventory spreadsheet, commission tracker in QuickBooks, and manual NAR compliance.
+          That stack costs $4–12K/month before you count the labor gluing it together. Our top tier &mdash; the
+          Bundle at Enterprise &mdash; replaces all of it and adds Ava for <strong>$4,997/mo</strong>.
+        </p>
+        <nav class="price-jump" aria-label="Jump to a pricing section">
+          <a href="#bundle">Bundle (both systems)</a>
+          <a href="#system-1">System 1: Co-Op Network</a>
+          <a href="#system-2">System 2: Ava (AI OSC)</a>
+          <a href="#add-ons">Add-Ons</a>
+          <a href="#founding">Founding Member Terms</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===================== BUNDLE (FEATURED) ===================== -->
+    <section id="bundle" class="section section--white" aria-labelledby="bundle-h">
+      <div class="container">
+        <div class="system-hero">
+          <div class="sys-mark bundle" aria-hidden="true">BOTH</div>
+          <div>
+            <span class="eyebrow" style="margin-bottom:2px;">Recommended</span>
+            <h2 id="bundle-h">The Bundle — Both Systems</h2>
+            <div class="sys-desc">Co-Op Agent Network + Ava (AI OSC) together. Most builders come here.</div>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+
+          <!-- Starter Bundle -->
+          <div class="card price-card">
+            <span class="tag">Starter Bundle</span>
+            <h3>1–2 subdivisions · under 50 closings/yr</h3>
+            <p class="best-for">For smaller builders piloting both systems in one or two communities.</p>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$5,000</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$1,297<small>/mo</small></span></div>
+            </div>
+            <div class="savings-band">Saves $1,000 setup + $197/mo vs. standalone</div>
+            <ul>
+              <li>Co-Op Network — Starter limits (25 agents, 100 lots)</li>
+              <li>Ava — Starter limits (500 conversations/mo, 200 min voice)</li>
+              <li>English</li>
+              <li>Standard CRM sync</li>
+              <li>Monthly compliance &amp; fair-housing report</li>
+            </ul>
+            <a href="book-demo.html" class="btn btn-ghost">Book a Demo</a>
+          </div>
+
+          <!-- Mid-Range Bundle (FEATURED) -->
+          <div class="card price-card featured">
+            <span class="tag">Mid-Range Bundle</span>
+            <h3>3–10 subdivisions · 50–200 closings/yr</h3>
+            <p class="best-for">The sweet spot for most production and semi-custom builders.</p>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$8,500</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$2,497<small>/mo</small></span></div>
+            </div>
+            <div class="savings-band">Saves $2,000 setup + $497/mo vs. standalone</div>
+            <ul>
+              <li>Co-Op Network — Mid limits (150 agents, 500 lots, full milestone automation)</li>
+              <li>Ava — Mid limits (2,000 conversations/mo, 1,000 min voice)</li>
+              <li>English + Spanish, custom voice</li>
+              <li>Two-way CRM sync + custom workflow rules</li>
+              <li>Weekly compliance &amp; fair-housing report</li>
+              <li>Named Customer Success lead</li>
+            </ul>
+            <a href="book-demo.html" class="btn btn-primary">Book a Demo</a>
+          </div>
+
+          <!-- Enterprise Bundle -->
+          <div class="card price-card">
+            <span class="tag">Enterprise Bundle</span>
+            <h3>10+ subdivisions · 200+ closings/yr</h3>
+            <p class="best-for">For multi-market builders replacing the entire fragmented stack.</p>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$15,000</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$4,997<small>/mo</small></span></div>
+            </div>
+            <div class="savings-band">Saves $5,500 setup + $997/mo vs. standalone</div>
+            <ul>
+              <li>Co-Op Network — unlimited agents / lots · white-label · API access</li>
+              <li>Ava — 10,000 conversations/mo, 5,000 min voice (overage $0.45/min)</li>
+              <li>Multi-language, custom AI persona</li>
+              <li>Custom integrations &amp; data warehouse export</li>
+              <li>Real-time compliance dashboard</li>
+              <li>Dedicated Customer Success team + QBRs</li>
+            </ul>
+            <a href="contact.html" class="btn btn-ghost">Contact sales</a>
+          </div>
+        </div>
+
+        <div class="callout amber mt-5">
+          <strong>Why the Bundle math works.</strong> A Mid-Range builder replacing a typical $6–8K/mo stack
+          (CRM + dialer + scheduling + inventory tool + commission tracker) drops to $2,497/mo on the Bundle
+          &mdash; and adds 24/7 AI lead coverage plus NAR-compliant co-op registration on top. The savings
+          alone typically pay for the platform inside quarter one.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SYSTEM 1 STANDALONE ===================== -->
+    <section id="system-1" class="section section--ice" aria-labelledby="s1-h">
+      <div class="container">
+        <div class="system-hero">
+          <div class="sys-mark" aria-hidden="true">CO-OP</div>
+          <div>
+            <span class="eyebrow" style="margin-bottom:2px;">Standalone Option 1</span>
+            <h2 id="s1-h">System 1 — Home Builder Co-Op Agent Network</h2>
+            <div class="sys-desc">The Co-Op Network on its own &mdash; for builders who already have after-hours lead coverage sorted and just need the NAR-compliant agent-registration rail.</div>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+
+          <div class="card price-card">
+            <span class="tag">Starter</span>
+            <h3>1–2 subdivisions · under 50 closings/yr</h3>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$2,500</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$497<small>/mo</small></span></div>
+            </div>
+            <ul>
+              <li>Up to 25 active agent registrations</li>
+              <li>Up to 100 lots</li>
+              <li>Builder-branded certificates</li>
+              <li>Standard CRM sync</li>
+            </ul>
+            <a href="book-demo.html" class="btn btn-ghost">Book a Demo</a>
+          </div>
+
+          <div class="card price-card">
+            <span class="tag">Mid-Range</span>
+            <h3>3–10 subdivisions · 50–200 closings/yr</h3>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$4,500</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$997<small>/mo</small></span></div>
+            </div>
+            <ul>
+              <li>Up to 150 active agents</li>
+              <li>Up to 500 lots</li>
+              <li>Full milestone automation</li>
+              <li>Two-way CRM sync</li>
+            </ul>
+            <a href="book-demo.html" class="btn btn-ghost">Book a Demo</a>
+          </div>
+
+          <div class="card price-card">
+            <span class="tag">Enterprise</span>
+            <h3>10+ subdivisions · 200+ closings/yr</h3>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$8,500</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$1,997<small>/mo</small></span></div>
+            </div>
+            <ul>
+              <li>Unlimited agents / lots</li>
+              <li>White-label</li>
+              <li>API access</li>
+              <li>Dedicated Customer Success manager</li>
+            </ul>
+            <a href="contact.html" class="btn btn-ghost">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SYSTEM 2 STANDALONE ===================== -->
+    <section id="system-2" class="section section--white" aria-labelledby="s2-h">
+      <div class="container">
+        <div class="system-hero">
+          <div class="sys-mark amber" aria-hidden="true">AVA</div>
+          <div>
+            <span class="eyebrow" style="margin-bottom:2px;">Standalone Option 2</span>
+            <h2 id="s2-h">System 2 — Ava (AI Onsite Sales Coordinator)</h2>
+            <div class="sys-desc">Ava on her own &mdash; for builders who don't work with outside agents but need 24/7 lead capture, qualification, and warm transfer.</div>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card price-card">
+            <span class="tag">Starter</span>
+            <h3>1 subdivision &middot; English only</h3>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$3,500</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$997<small>/mo</small></span></div>
+            </div>
+            <ul>
+              <li>500 conversations/month</li>
+              <li>200 minutes voice</li>
+              <li>Web chat + SMS + voice</li>
+              <li>Fair-housing rigor built in</li>
+            </ul>
+            <a href="book-demo.html" class="btn btn-ghost">Book a Demo</a>
+          </div>
+
+          <div class="card price-card">
+            <span class="tag">Mid-Range</span>
+            <h3>Up to 5 subdivisions &middot; EN + ES</h3>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$6,000</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$1,997<small>/mo</small></span></div>
+            </div>
+            <ul>
+              <li>2,000 conversations/month</li>
+              <li>1,000 minutes voice</li>
+              <li>Custom voice</li>
+              <li>Named Customer Success lead</li>
+            </ul>
+            <a href="book-demo.html" class="btn btn-ghost">Book a Demo</a>
+          </div>
+
+          <div class="card price-card">
+            <span class="tag">Enterprise</span>
+            <h3>Unlimited subdivisions &middot; multi-language</h3>
+            <div class="price-block">
+              <div class="price-line"><span class="price-label">Setup (one-time)</span><span class="price-value">$12,000</span></div>
+              <div class="price-line"><span class="price-label">Monthly</span><span class="price-value">$3,997<small>/mo</small></span></div>
+            </div>
+            <ul>
+              <li>10,000 conversations/month</li>
+              <li>5,000 minutes voice</li>
+              <li>Overage at $0.45/min</li>
+              <li>Custom AI persona</li>
+            </ul>
+            <a href="contact.html" class="btn btn-ghost">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="add-ons" class="section section--ice" aria-labelledby="addons-h">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Add-ons (available on all tiers)</span>
+          <h2 id="addons-h">Optional upgrades</h2>
+        </div>
+        <div class="addon-grid">
+          <div class="addon">
+            <h4>Additional subdivision</h4>
+            <p>Beyond your tier's included limit.</p>
+            <div class="addon-price">$97 / mo each</div>
+          </div>
+          <div class="addon">
+            <h4>Custom AI voice clone</h4>
+            <p>Ava speaks in your named brand voice.</p>
+            <div class="addon-price">$1,500 one-time</div>
+          </div>
+          <div class="addon">
+            <h4>External CRM connector</h4>
+            <p>Lasso, BuilderTrend, and other builder-specific systems.</p>
+            <div class="addon-price">$497 setup + $97 / mo</div>
+          </div>
+          <div class="addon">
+            <h4>Bilingual AI OSC add-on</h4>
+            <p>Adds a second language beyond English on Starter tiers.</p>
+            <div class="addon-price">$297 / mo</div>
+          </div>
+          <div class="addon">
+            <h4>White-label portal</h4>
+            <p>Hosted at your builder's own domain.</p>
+            <div class="addon-price">$1,500 setup + $97 / mo</div>
+          </div>
+          <div class="addon">
+            <h4>Dispute resolution case file</h4>
+            <p>Litigation-ready packet with full audit trail.</p>
+            <div class="addon-price">$295 per case</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="founding" class="section section--navy" aria-labelledby="fm-h">
+      <div class="container container--narrow text-center">
+        <span class="eyebrow" style="color: var(--amber);">Special launch pricing &mdash; first 25 builders</span>
+        <h2 id="fm-h">Founding-member terms.</h2>
+        <p style="color:#CADCFC;">
+          <strong>50% off setup on all tiers.</strong> <strong>First 60 days free.</strong> <strong>Monthly rate locked for 36 months.</strong>
+          Free annual reviews plus direct roadmap input. Founding-member status stays on the account for life.
+        </p>
+        <div style="background: rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16); padding: 22px; border-radius: var(--radius); margin: 24px auto; max-width: 560px; text-align: left;">
+          <div style="color:#CADCFC; font-size:0.9rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px;">Example: Mid-Range Bundle as founding member</div>
+          <div style="display: flex; justify-content: space-between; color:#fff; margin: 6px 0;"><span>List setup</span><span>$8,500</span></div>
+          <div style="display: flex; justify-content: space-between; color:#fff; margin: 6px 0;"><span>Founding setup (50% off)</span><span style="color: var(--amber);">$4,250</span></div>
+          <div style="display: flex; justify-content: space-between; color:#fff; margin: 6px 0;"><span>List monthly</span><span>$2,497</span></div>
+          <div style="display: flex; justify-content: space-between; color:#fff; margin: 6px 0;"><span>First 60 days</span><span style="color: var(--amber);">$0</span></div>
+          <div style="display: flex; justify-content: space-between; color:#fff; margin: 6px 0; border-top: 1px solid rgba(255,255,255,0.16); padding-top: 10px;"><span>Locked rate through 36 months</span><span style="color: var(--amber);">$2,497 / mo</span></div>
+        </div>
+        <p style="color:#CADCFC;"><span data-counter-remaining>21</span> of <span data-counter-total>25</span> spots remaining. Program closes when full or in 14 days &mdash; whichever comes first.</p>
+        <div class="hero-ctas" style="justify-content: center;">
+          <a href="founding-member.html" class="btn btn-primary btn-lg">See the full offer</a>
+          <a href="apply-founding-member.html" class="btn btn-ghost-light btn-lg">Apply now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="faq-h">
+      <div class="container container--narrow">
+        <div class="section-heading">
+          <span class="eyebrow">Pricing questions</span>
+          <h2 id="faq-h">The most-asked questions</h2>
+        </div>
+        <div class="accordion" data-accordion-exclusive>
+          <details><summary>"Why is Bundle cheaper than System 1 + System 2 added together?"</summary><div class="accordion-body">Because the two systems share one buyer record, one timeline, and one integration surface. Running them together costs us less than running them separately, and we pass the difference through. On Mid-Range that's $2,000 off setup and $497/mo &mdash; nearly $8,000 in the first year.</div></details>
+          <details><summary>"How does this replace a $4&ndash;12K/mo stack?"</summary><div class="accordion-body">The Bundle absorbs: your CRM's front-of-funnel role (Ava captures and qualifies), your dialer's after-hours coverage, your scheduling tool's calendar integration, the inventory-tracker spreadsheet, and the commission-tracker workflow in QuickBooks. It also adds NAR-compliance scaffolding that most stacks don't have at all. You keep your CRM as the system of record; we sit in front of it and beside it.</div></details>
+          <details><summary>"What counts as a conversation in Ava's limits?"</summary><div class="accordion-body">A conversation is one buyer thread from first inbound touch through hand-off (or through auto-close after 14 days of silence). Multiple messages inside the same thread are one conversation. If you trip the tier limit, we notify you at 80% and move you to the next tier rather than running up overage &mdash; unless it's Enterprise, where voice overage bills at $0.45/min.</div></details>
+          <details><summary>"Can I start on Starter and move up later?"</summary><div class="accordion-body">Yes. Tier moves take 48 hours. We pro-rate the difference. No re-implementation needed &mdash; data, agents, communities, and integrations carry over. Founding members keep the founding-member discount on the new tier.</div></details>
+          <details><summary>"What does setup actually include?"</summary><div class="accordion-body">Floor-plan and inventory import, Ava persona configuration in your brand voice, CRM integration, lender/title network match, and a full sandbox test with your team before go-live. 14 days end-to-end.</div></details>
+          <details><summary>"What's the cancellation policy?"</summary><div class="accordion-body">Annual contracts auto-renew with 60 days' notice to cancel. Founding members keep their locked rate for 36 months across renewals. Data exports in standard formats anytime; no proprietary lock-in.</div></details>
+          <details><summary>"Do you offer multi-brand or holding-company pricing?"</summary><div class="accordion-body">Yes &mdash; that's the Enterprise Bundle. We'll consolidate billing and reporting across brands and BUs under a single MSA.</div></details>
+          <details><summary>"Are add-ons available on Starter?"</summary><div class="accordion-body">Yes. Every add-on is available on every tier. Additional subdivisions are the most common add-on on Starter &mdash; $97/mo per community beyond the tier limit.</div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ice" aria-labelledby="cta-h">
+      <div class="container container--narrow text-center">
+        <h2 id="cta-h">Want the exact math for your build volume?</h2>
+        <p class="lead">Book a 20-minute demo. We'll walk through the platform and email you a personalized side-by-side against your current stack.</p>
+        <div class="hero-ctas" style="justify-content: center;">
+          <a href="book-demo.html" class="btn btn-primary btn-lg">Book a 20-Minute Demo</a>
+          <a href="founding-member.html" class="btn btn-ghost btn-lg">Founding Member Offer</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="color:#fff;">
+            <span class="brand-mark">BC</span>
+            <span style="color:#fff;">Builder Co-Op Network<small style="color:#94A3B8;">BuilderCoOpNetwork.com</small></span>
+          </a>
+          <p style="margin-top: 18px; color:#94A3B8; font-size: 0.92rem;">The NAR-compliant agent network and 24/7 AI sales coordinator built for new-construction home builders.</p>
+        </div>
+        <div><h4>Product</h4><ul><li><a href="how-it-works.html">How It Works</a></li><li><a href="the-ai-osc.html">Ava (AI OSC)</a></li><li><a href="co-op-certificate.html">Co-Op Certificate</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="vs.html">Compared</a></li><li><a href="founding-member.html">Founding Member Offer</a></li></ul></div>
+        <div><h4>By Audience</h4><ul><li><a href="builders.html">For Builders</a></li><li><a href="for-agents.html">For Buyer Agents</a></li><li><a href="for-partners.html">For Lenders &amp; Title</a></li><li><a href="for-partners-comarketing.html">Partner Co-Marketing</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="faq.html">FAQ</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="press.html">Press</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Builder Co-Op Network. All rights reserved.</span>
+        <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

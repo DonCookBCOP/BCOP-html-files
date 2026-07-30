@@ -1,0 +1,6 @@
+# robots.txt — Builder Co-Op Network
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://BuilderCoOpNetwork.com/sitemap.xml

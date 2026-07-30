@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+  <title>Book a 20-Minute Demo | Builder Co-Op Network</title>
+  <meta name="description" content="See the platform live in 20 minutes. We'll show you the Co-Op Network, Ava in your brand voice, and build the ROI model on your closings and current sales spend." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Book a Demo — Builder Co-Op Network" />
+  <meta property="og:description" content="20 minutes. Live platform walkthrough. Personalized ROI model emailed afterward." />
+  <meta property="og:url" content="https://BuilderCoOpNetwork.com/book-demo.html" />
+  <meta property="og:image" content="https://BuilderCoOpNetwork.com/assets/og-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="Builder Co-Op Network — home">
+        <span class="brand-mark">BC</span>
+        <span>Builder Co-Op Network<small>NAR-Compliant Sales Platform for Home Builders</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="builders.html">For Builders</a>
+        <a href="for-agents.html">For Agents</a>
+        <a href="for-partners.html">Lenders &amp; Title</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="founding-member.html" class="btn btn-primary btn-sm">Become a Founding Member</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--white" aria-labelledby="hero-h">
+      <div class="container">
+        <div class="grid grid-2">
+          <div>
+            <span class="eyebrow">Book a Demo</span>
+            <h1 id="hero-h">20 minutes. Live platform. Your numbers.</h1>
+            <p class="lead">
+              On the demo we'll: (1) show you the Co-Op Network registration flow end-to-end, (2) demonstrate
+              Ava configured against one of our reference communities, and (3) build a live ROI model using
+              your closings volume, your ASP, and your current sales-coverage spend. You'll get the model
+              emailed to you within the day.
+            </p>
+            <p><strong>You'll meet</strong> a member of our senior team — not an SDR — so you can ask anything technical, commercial, or compliance-related and get a real answer.</p>
+
+            <h3 class="mt-4">What we'll need from you</h3>
+            <ul>
+              <li>Your rough annual closings volume</li>
+              <li>Number of active subdivisions / communities</li>
+              <li>The CRM and lead-management tools you're currently using</li>
+              <li>Any specific questions you want answered</li>
+            </ul>
+          </div>
+
+          <div>
+            <!-- ============================================================
+                 CALENDAR EMBED PLACEHOLDER
+                 ============================================================
+                 Replace this <div> with the embed snippet from your scheduler.
+                   • Calendly:   <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR_LINK"></div>
+                                 + <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+                   • GoHighLevel: paste your GHL calendar embed iframe
+                   • SavvyCal:   <a href="https://savvycal.com/YOUR/booking" class="savvycal-embed">...</a>
+                                 + <script src="https://embed.savvycal.com/v1/inline.js"></script>
+                 If you'd rather collect details and have us reach out, the
+                 fallback form below is wired and will validate.
+                 ============================================================ -->
+            <div class="callout">
+              <strong>Scheduler embed goes here.</strong> Until then, fill out the form and we'll reach out to schedule within one business day.
+            </div>
+
+            <div class="form-card mt-3">
+              <h3>Tell us about your build operation</h3>
+
+              <!-- ============================================================
+                   FORM ENDPOINT PLACEHOLDER
+                   ------------------------------------------------------------
+                   Replace action="" with one of:
+                     • GoHighLevel form action URL
+                     • Formspree: https://formspree.io/f/YOUR_ID
+                     • Netlify Forms: add netlify attribute and remove action
+                   Search: FORM-ENDPOINT-TO-REPLACE
+                   ============================================================ -->
+              <form data-validated method="POST" action="https://FORM-ENDPOINT-TO-REPLACE.example.com">
+                <input type="hidden" name="_form" value="book-demo" />
+                <input type="hidden" name="_redirect" value="thank-you.html" />
+
+                <div class="form-row">
+                  <label for="name">Your name <span aria-hidden="true">*</span></label>
+                  <input id="name" name="name" type="text" required />
+                </div>
+                <div class="form-row">
+                  <label for="company">Company / builder name <span aria-hidden="true">*</span></label>
+                  <input id="company" name="company" type="text" required />
+                </div>
+                <div class="form-row">
+                  <label for="email">Work email <span aria-hidden="true">*</span></label>
+                  <input id="email" name="email" type="email" required />
+                </div>
+                <div class="form-row">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" data-validate="phone" />
+                </div>
+                <div class="form-row">
+                  <label for="closings">Closings per year <span aria-hidden="true">*</span></label>
+                  <select id="closings" name="closings" required>
+                    <option value="">Select…</option>
+                    <option>Under 30</option>
+                    <option>30–75</option>
+                    <option>75–150</option>
+                    <option>150–250</option>
+                    <option>250–500</option>
+                    <option>500+</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="communities">Active communities / subdivisions <span aria-hidden="true">*</span></label>
+                  <select id="communities" name="communities" required>
+                    <option value="">Select…</option>
+                    <option>1–2</option>
+                    <option>3–5</option>
+                    <option>6–10</option>
+                    <option>11–25</option>
+                    <option>26+</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="stack">Current CRM / sales tools</label>
+                  <input id="stack" name="stack" type="text" placeholder="e.g., HubSpot, Lasso, GHL, custom" />
+                </div>
+                <div class="form-row">
+                  <label for="notes">Anything specific you want covered?</label>
+                  <textarea id="notes" name="notes" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg">Request a demo</button>
+                <p class="muted mt-2" style="font-size:0.85rem;">We'll reach out within one business day to schedule.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="color:#fff;">
+            <span class="brand-mark">BC</span>
+            <span style="color:#fff;">Builder Co-Op Network<small style="color:#94A3B8;">BuilderCoOpNetwork.com</small></span>
+          </a>
+          <p style="margin-top: 18px; color:#94A3B8; font-size: 0.92rem;">The NAR-compliant agent network and 24/7 AI sales coordinator built for new-construction home builders.</p>
+        </div>
+        <div><h4>Product</h4><ul><li><a href="how-it-works.html">How It Works</a></li><li><a href="the-ai-osc.html">Ava (AI OSC)</a></li><li><a href="co-op-certificate.html">Co-Op Certificate</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="vs.html">Compared</a></li><li><a href="founding-member.html">Founding Member Offer</a></li></ul></div>
+        <div><h4>By Audience</h4><ul><li><a href="builders.html">For Builders</a></li><li><a href="for-agents.html">For Buyer Agents</a></li><li><a href="for-partners.html">For Lenders &amp; Title</a></li><li><a href="for-partners-comarketing.html">Partner Co-Marketing</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="faq.html">FAQ</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="press.html">Press</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Builder Co-Op Network. All rights reserved.</span>
+        <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
